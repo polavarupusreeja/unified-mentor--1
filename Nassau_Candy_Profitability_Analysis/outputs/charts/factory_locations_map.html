@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_5457da0432e43a37e0a79882c233ba62 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_5457da0432e43a37e0a79882c233ba62" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_5457da0432e43a37e0a79882c233ba62 = L.map(
+                "map_5457da0432e43a37e0a79882c233ba62",
+                {
+                    center: [37.9282084, -93.91483020000001],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_906724743088a1675eb1cb0caaf58f76 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_906724743088a1675eb1cb0caaf58f76.addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var marker_ffc84a22041b68c03b5a8f8c2cd5ecc4 = L.marker(
+                [32.881893, -111.768036],
+                {
+}
+            ).addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var icon_ca554a3e60c0b9cef1dfaf39ed0fbd84 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_dcfc56f3c2069cb8deb2eb3bdd39b8bf = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c597d06f8ebaef74bb38b86f8fd4f5e5 = $(`<div id="html_c597d06f8ebaef74bb38b86f8fd4f5e5" style="width: 100.0%; height: 100.0%;"><b>Lot's O' Nuts</b><br>Lat: 32.8819, Lon: -111.7680</div>`)[0];
+                popup_dcfc56f3c2069cb8deb2eb3bdd39b8bf.setContent(html_c597d06f8ebaef74bb38b86f8fd4f5e5);
+            
+        
+
+        marker_ffc84a22041b68c03b5a8f8c2cd5ecc4.bindPopup(popup_dcfc56f3c2069cb8deb2eb3bdd39b8bf)
+        ;
+
+        
+    
+    
+            marker_ffc84a22041b68c03b5a8f8c2cd5ecc4.bindTooltip(
+                `<div>
+                     Lot's O' Nuts
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ffc84a22041b68c03b5a8f8c2cd5ecc4.setIcon(icon_ca554a3e60c0b9cef1dfaf39ed0fbd84);
+            
+    
+            var marker_a05275c23ebdb180d1a5bcd58c430901 = L.marker(
+                [32.076176, -81.088371],
+                {
+}
+            ).addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var icon_fe053e35f9777494d3610042b4693c31 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_10a4d1bfedde414ea5dd99aaf914710f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_31e24c5a2e1d08b12b913b5433105765 = $(`<div id="html_31e24c5a2e1d08b12b913b5433105765" style="width: 100.0%; height: 100.0%;"><b>Wicked Choccy's</b><br>Lat: 32.0762, Lon: -81.0884</div>`)[0];
+                popup_10a4d1bfedde414ea5dd99aaf914710f.setContent(html_31e24c5a2e1d08b12b913b5433105765);
+            
+        
+
+        marker_a05275c23ebdb180d1a5bcd58c430901.bindPopup(popup_10a4d1bfedde414ea5dd99aaf914710f)
+        ;
+
+        
+    
+    
+            marker_a05275c23ebdb180d1a5bcd58c430901.bindTooltip(
+                `<div>
+                     Wicked Choccy's
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_a05275c23ebdb180d1a5bcd58c430901.setIcon(icon_fe053e35f9777494d3610042b4693c31);
+            
+    
+            var marker_2697acd3a7bd025ac5bcceea86358a82 = L.marker(
+                [48.11914, -96.18115],
+                {
+}
+            ).addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var icon_3d28faa8a36ab54a5e9ab0ee43502bb4 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_6a6950e015893ce417989f379f9a00ca = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e5c3e4419451b0ecb11e9756d84def3e = $(`<div id="html_e5c3e4419451b0ecb11e9756d84def3e" style="width: 100.0%; height: 100.0%;"><b>Sugar Shack</b><br>Lat: 48.1191, Lon: -96.1812</div>`)[0];
+                popup_6a6950e015893ce417989f379f9a00ca.setContent(html_e5c3e4419451b0ecb11e9756d84def3e);
+            
+        
+
+        marker_2697acd3a7bd025ac5bcceea86358a82.bindPopup(popup_6a6950e015893ce417989f379f9a00ca)
+        ;
+
+        
+    
+    
+            marker_2697acd3a7bd025ac5bcceea86358a82.bindTooltip(
+                `<div>
+                     Sugar Shack
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_2697acd3a7bd025ac5bcceea86358a82.setIcon(icon_3d28faa8a36ab54a5e9ab0ee43502bb4);
+            
+    
+            var marker_1c66cb4c0580ac388b0d60641adb6d17 = L.marker(
+                [41.446333, -90.565487],
+                {
+}
+            ).addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var icon_79064394129fd4e80c4faee75765e784 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_9b45a3ec4a0680fddf0f3a656624fcf7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2745a67b081f8ae67faeca4ae5a87146 = $(`<div id="html_2745a67b081f8ae67faeca4ae5a87146" style="width: 100.0%; height: 100.0%;"><b>Secret Factory</b><br>Lat: 41.4463, Lon: -90.5655</div>`)[0];
+                popup_9b45a3ec4a0680fddf0f3a656624fcf7.setContent(html_2745a67b081f8ae67faeca4ae5a87146);
+            
+        
+
+        marker_1c66cb4c0580ac388b0d60641adb6d17.bindPopup(popup_9b45a3ec4a0680fddf0f3a656624fcf7)
+        ;
+
+        
+    
+    
+            marker_1c66cb4c0580ac388b0d60641adb6d17.bindTooltip(
+                `<div>
+                     Secret Factory
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_1c66cb4c0580ac388b0d60641adb6d17.setIcon(icon_79064394129fd4e80c4faee75765e784);
+            
+    
+            var marker_ae3d270bfb9cedd95dd6d1bfc9d557b4 = L.marker(
+                [35.1175, -89.971107],
+                {
+}
+            ).addTo(map_5457da0432e43a37e0a79882c233ba62);
+        
+    
+            var icon_b37b1527218ace75550c5d0d33503d35 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_3777dc20ead0e9ddd088120c6e31c89b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8dd63f6c6fed803bf040cc5db49b35b1 = $(`<div id="html_8dd63f6c6fed803bf040cc5db49b35b1" style="width: 100.0%; height: 100.0%;"><b>The Other Factory</b><br>Lat: 35.1175, Lon: -89.9711</div>`)[0];
+                popup_3777dc20ead0e9ddd088120c6e31c89b.setContent(html_8dd63f6c6fed803bf040cc5db49b35b1);
+            
+        
+
+        marker_ae3d270bfb9cedd95dd6d1bfc9d557b4.bindPopup(popup_3777dc20ead0e9ddd088120c6e31c89b)
+        ;
+
+        
+    
+    
+            marker_ae3d270bfb9cedd95dd6d1bfc9d557b4.bindTooltip(
+                `<div>
+                     The Other Factory
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_ae3d270bfb9cedd95dd6d1bfc9d557b4.setIcon(icon_b37b1527218ace75550c5d0d33503d35);
+            
+</script>
+</html>
